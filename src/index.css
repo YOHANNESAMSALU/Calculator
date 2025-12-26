@@ -1,0 +1,95 @@
+body{
+  margin: 0;
+  padding: 0;
+}
+
+.calculator-brder{
+  background-color: rgba(19, 18, 18, 0.938);
+  height: 590px;
+  width: 360px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.74);
+}
+.calculator-brder1{
+  background-color: black;
+  height:600px ;
+  width: 350px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.801);
+}
+
+.container{
+display: grid;
+border-radius: 20px;
+padding: 18px;
+grid-template-columns: repeat(4, 1fr);
+  background-color: rgba(0, 0, 0, 0.548);
+  height: 570px;
+  width: 320px;
+}
+.input-field{
+  grid-column: span 4;
+  height: 80px;
+  width: 100%;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  background-color:rgba(0, 0, 0, 0.548);
+  color: #038b2c;
+  font-size: 36px;
+  text-align: right;
+  padding: 10px;
+  box-sizing: border-box;
+  border: none;
+}
+.calculator{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+  height: 100vh;
+  text-align: center;
+  background-color: #282c34;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+.button{
+  background-color: #0c0c0c;
+  color: white;
+}
+.equal, .operator, .button, .light-black{
+  height: 70px;
+  width: 70px;
+  font-size: 30px;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+}
+.operator{
+  background-color: rgb(107, 106, 106);
+  color: black;
+}
+.equal{
+  grid-column-start: 1;
+  grid-column-end: 5;
+
+  width: 95%;
+  border-radius: 10px;
+  color: white;
+  background-color: #038b2c;
+}
+.equal:hover, .operator:hover, .button:hover, .light-black:hover{
+  opacity: 0.8;
+}
+.light-black{
+  background-color: #18191a;
+  color: white
+}

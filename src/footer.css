@@ -1,0 +1,35 @@
+/* Footer */
+footer {
+  background: #2668aa;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 0;
+}
+
+.social-links {
+  margin: 1rem 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.social-links a {
+  color: white;
+  margin: 0.5rem;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+footer  h2 {
+   background: linear-gradient(
+    to right,
+    rgb(71, 1, 1),
+    rgb(148, 38, 4),
+    rgb(255, 60, 0)
+  );
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: 0;
+  font-size: 2rem;
+}
